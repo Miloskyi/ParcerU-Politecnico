@@ -5,7 +5,15 @@
   "private": true,
   "type": "module",
   "author": "Equipo Softserve - adaptación Poli JIC 2026",
-  "keywords": ["react", "vite", "tailwind", "poli-jic", "politecnico", "copiloto", "ia"],
+  "keywords": [
+    "react",
+    "vite",
+    "tailwind",
+    "poli-jic",
+    "politecnico",
+    "copiloto",
+    "ia"
+  ],
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5173",
     "build": "vite build",
@@ -33,6 +41,7 @@
     "@vitest/coverage-v8": "^1.6.0",
     "@vitest/ui": "^1.6.0",
     "autoprefixer": "^10.4.19",
+    "axe-core": "^4.14.1",
     "eslint": "^8.57.0",
     "eslint-plugin-react": "^7.34.3",
     "eslint-plugin-react-hooks": "^4.6.2",

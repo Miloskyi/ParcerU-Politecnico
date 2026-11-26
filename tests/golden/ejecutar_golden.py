@@ -21,7 +21,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-from tests.support.cliente_api import API_URL, chat, palabras, tiene_fuentes
+from tests.support.cliente_api import API_URL, chat, normalizar, palabras, tiene_fuentes
 
 DIR = Path(__file__).parent
 RAIZ = DIR.parents[1]
@@ -30,7 +30,7 @@ LINEA_BASE = DIR / "linea_base.json"
 
 
 def evaluar(item: dict, d: dict) -> dict:
-    texto = d.get("respuesta", "") or ""
+    texto = normalizar(d.get("respuesta", "") or "")
     grupos = item["hechos_clave"]
     cumplidos = [any(re.search(p, texto, re.I) for p in alternativas) for alternativas in grupos]
     prohibidos = [p for p in item.get("prohibido", []) if re.search(p, texto, re.I)]
@@ -125,6 +125,23 @@ def ejecutar(ciclo: str, ids: list[str] | None = None, guardar_linea_base: bool 
     (destino / f"{ciclo}.json").write_text(json.dumps(salida, ensure_ascii=False, indent=2), encoding="utf-8")
     if guardar_linea_base:
         LINEA_BASE.write_text(json.dumps(salida, ensure_ascii=False, indent=2), encoding="utf-8")
+    return salida
+
+
+def reevaluar(ciclo: str) -> dict:
+    """Recalcula la evaluación de un resultado guardado (sin volver a consultar el LLM)."""
+    ruta = RAIZ / "test-results" / "golden" / f"{ciclo}.json"
+    salida = json.loads(ruta.read_text(encoding="utf-8"))
+    por_id = {p["id"]: p for p in json.loads(GOLDEN.read_text(encoding="utf-8"))["preguntas"]}
+    for r in salida["resultados"]:
+        ev = r["evaluacion"]
+        d = {"respuesta": ev["respuesta"], "http": ev["http"], "latencia_s": ev["latencia_s"], "intencion": ev["intencion"],
+             "es_urgente": ev["es_urgente"], "puntuacion": ev["puntuacion"], "verificacion_ok": ev["verificacion_ok"],
+             "agente_usado": "error" if ev["error_tecnico"] else ""}
+        r["evaluacion"] = evaluar(por_id[r["id"]], d)
+    salida["indicadores"] = indicadores(salida["resultados"])
+    salida["regresion"] = comparar_con_linea_base(salida) if ciclo != "ciclo1" else None
+    ruta.write_text(json.dumps(salida, ensure_ascii=False, indent=2), encoding="utf-8")
     return salida
 
 

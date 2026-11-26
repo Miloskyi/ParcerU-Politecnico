@@ -48,6 +48,8 @@ def chat(mensaje: str, perfil: str = "pregrado", sede: str | None = None,
         r = httpx.post(f"{API_URL}/api/chat", json=cuerpo, timeout=120)
         _ultima = time.monotonic()
         datos = r.json() if r.headers.get("content-type", "").startswith("application/json") else {"texto": r.text}
+        if isinstance(datos.get("respuesta"), str):
+            datos["respuesta"] = normalizar(datos["respuesta"])
         datos.update({"http": r.status_code, "latencia_s": round(time.perf_counter() - t0, 2), "peticion": cuerpo})
         # El backend convierte un 429 de Groq en una respuesta de error genérica: se reintenta tras 60 s
         if r.status_code == 200 and datos.get("agente_usado") == "error" and intento < reintentos:
@@ -55,6 +57,14 @@ def chat(mensaje: str, perfil: str = "pregrado", sede: str | None = None,
             continue
         return datos
     return datos
+
+
+_ESPACIOS = str.maketrans({" ": " ", " ": " ", " ": " ", "‑": "-", "‐": "-", "–": "-"})
+
+
+def normalizar(texto: str) -> str:
+    """Normaliza espacios y guiones tipográficos que el LLM emite (U+202F, U+2011...) para evaluar con regex."""
+    return (texto or "").translate(_ESPACIOS)
 
 
 def palabras(texto: str) -> int:
