@@ -1,0 +1,58 @@
+{
+  "fuente": "Calendario académico Poli JIC — Acuerdo Consejo Académico 09 del 09 de julio de 2026 (modifica el Acuerdo 44 del 04 de diciembre de 2025)",
+  "url_oficial": "https://www.politecnicojic.edu.co/calendario-academico",
+  "semestres": [
+    {
+      "semestre": "2026-1",
+      "estado": "historico",
+      "descripcion": "Primer semestre académico 2026 — Politécnico Colombiano Jaime Isaza Cadavid",
+      "eventos": [
+        {"evento": "Primer periodo de clases", "inicio": "2 febrero 2026", "fin": "29 marzo 2026", "notas": "Primer bloque de 8 semanas de clases.", "tipo_evento": "clases"},
+        {"evento": "Semana Santa", "inicio": "30 marzo 2026", "fin": "5 abril 2026", "notas": "Receso académico.", "tipo_evento": "receso"},
+        {"evento": "Semana primer parcial", "inicio": "6 abril 2026", "fin": "12 abril 2026", "notas": "Reporte de notas del primer parcial hasta el 26 de abril de 2026 a las 11:59 p.m.", "tipo_evento": "evaluacion"},
+        {"evento": "Segundo periodo de clases", "inicio": "13 abril 2026", "fin": "7 junio 2026", "notas": "Segundo bloque de 8 semanas de clases.", "tipo_evento": "clases"},
+        {"evento": "Aplicación de evaluación docente", "inicio": "4 mayo 2026", "fin": "31 mayo 2026", "notas": "Evaluación de los docentes por parte de los estudiantes.", "tipo_evento": "otro"},
+        {"evento": "Solicitud de validaciones", "inicio": "", "fin": "29 mayo 2026", "notas": "Las pruebas de validación las definen los Consejos de Facultad. Reporte de notas de validación hasta el 18 de junio de 2026 a las 5:00 p.m.", "tipo_evento": "tramite"},
+        {"evento": "Solicitud de transferencias internas", "inicio": "", "fin": "5 junio 2026", "notas": "Fecha límite para solicitar transferencia interna entre programas.", "tipo_evento": "tramite"},
+        {"evento": "Cancelación de asignaturas y semestre académico", "inicio": "", "fin": "7 junio 2026", "notas": "Hasta las 11:59 p.m., vía web en el Portal Académico.", "tipo_evento": "tramite"},
+        {"evento": "Semana segundo parcial (final)", "inicio": "8 junio 2026", "fin": "14 junio 2026", "notas": "Reporte de notas del segundo parcial y seguimiento (100%) hasta el 21 de junio de 2026 a las 11:59 p.m.", "tipo_evento": "evaluacion"},
+        {"evento": "Cursos vacacionales", "inicio": "22 junio 2026", "fin": "12 julio 2026", "notas": "Inscripción el 12 de junio; pago hasta el 19 de junio a las 4:00 p.m.; reporte de notas hasta el 13 de julio.", "tipo_evento": "clases"},
+        {"evento": "Entrega de liquidación 2026-2 (estudiantes antiguos)", "inicio": "26 junio 2026", "fin": "", "notas": "La liquidación de matrícula se descarga desde el Portal Académico.", "tipo_evento": "matricula"},
+        {"evento": "Pago de matrícula 2026-2 sin recargo", "inicio": "", "fin": "6 julio 2026", "notas": "Hasta las 4:00 p.m. Con recargo del 10% hasta el 8 de julio y del 20% hasta el 10 de julio (4:00 p.m.).", "tipo_evento": "matricula"},
+        {"evento": "Registro de asignaturas estudiantes antiguos 2026-2", "inicio": "21 julio 2026", "fin": "28 julio 2026", "notas": "Publicación de asesoría y citas para automatrícula: 15 de julio. Autoajustes de matrícula: 29 y 30 de julio (8:00 a.m.–5:00 p.m.).", "tipo_evento": "matricula"},
+        {"evento": "Silla vacía 2026-2", "inicio": "27 julio 2026", "fin": "6 agosto 2026", "notas": "Inscripción 27 de julio, registro 3 de agosto, liquidación 4 de agosto y pago 6 de agosto.", "tipo_evento": "matricula"}
+      ]
+    },
+    {
+      "semestre": "2026-2",
+      "estado": "activo",
+      "descripcion": "Segundo semestre académico 2026 — Politécnico Colombiano Jaime Isaza Cadavid",
+      "eventos": [
+        {"evento": "Inicio de clases 2026-2", "inicio": "10 agosto 2026", "fin": "", "notas": "Inicio oficial del periodo académico 2026-2.", "tipo_evento": "clases"},
+        {"evento": "Primer periodo de clases", "inicio": "10 agosto 2026", "fin": "4 octubre 2026", "notas": "Primer bloque de 8 semanas de clases.", "tipo_evento": "clases"},
+        {"evento": "Solicitud de homologación de asignaturas", "inicio": "", "fin": "28 agosto 2026", "notas": "Fecha límite para solicitar homologaciones en el semestre 2026-2.", "tipo_evento": "tramite"},
+        {"evento": "Semana primer parcial", "inicio": "5 octubre 2026", "fin": "11 octubre 2026", "notas": "Reporte de notas del primer parcial hasta el 25 de octubre de 2026 a las 11:59 p.m.", "tipo_evento": "evaluacion"},
+        {"evento": "Segundo periodo de clases", "inicio": "13 octubre 2026", "fin": "6 diciembre 2026", "notas": "Segundo bloque de 8 semanas de clases.", "tipo_evento": "clases"},
+        {"evento": "Aplicación de evaluación docente", "inicio": "9 noviembre 2026", "fin": "7 diciembre 2026", "notas": "Evaluación de los docentes por parte de los estudiantes.", "tipo_evento": "otro"},
+        {"evento": "Solicitud de validaciones", "inicio": "", "fin": "27 noviembre 2026", "notas": "Las pruebas de validación las definen los Consejos de Facultad. Reporte de notas de validación hasta el 17 de diciembre de 2026 a las 5:00 p.m.", "tipo_evento": "tramite"},
+        {"evento": "Solicitud de transferencias internas", "inicio": "", "fin": "4 diciembre 2026", "notas": "Fecha límite para solicitar transferencia interna entre programas.", "tipo_evento": "tramite"},
+        {"evento": "Cancelación de asignaturas y semestre académico", "inicio": "", "fin": "6 diciembre 2026", "notas": "Hasta las 11:59 p.m., vía web en el Portal Académico.", "tipo_evento": "tramite"},
+        {"evento": "Semana segundo parcial (final)", "inicio": "7 diciembre 2026", "fin": "13 diciembre 2026", "notas": "Reporte de notas del segundo parcial y seguimiento (100%) hasta el 20 de diciembre de 2026 a las 11:59 p.m.", "tipo_evento": "evaluacion"},
+        {"evento": "Entrega de liquidación 2027-1 (estudiantes antiguos)", "inicio": "23 diciembre 2026", "fin": "", "notas": "La liquidación de matrícula se descarga desde el Portal Académico.", "tipo_evento": "matricula"},
+        {"evento": "Pago de matrícula 2027-1 sin recargo", "inicio": "", "fin": "30 diciembre 2026", "notas": "Hasta las 4:00 p.m. Con recargo del 10% hasta el 7 de enero de 2027 a las 4:00 p.m.", "tipo_evento": "matricula"}
+      ]
+    },
+    {
+      "semestre": "2027-1",
+      "estado": "futuro",
+      "descripcion": "Primer semestre académico 2027 — fechas de matrícula publicadas",
+      "eventos": [
+        {"evento": "Publicación de asesoría y citas para automatrícula", "inicio": "13 enero 2027", "fin": "", "notas": "Las citas se consultan en el Portal Académico.", "tipo_evento": "matricula"},
+        {"evento": "Registro de asignaturas estudiantes antiguos", "inicio": "18 enero 2027", "fin": "22 enero 2027", "notas": "Automatrícula en el Portal Académico (Universitas XXI).", "tipo_evento": "matricula"},
+        {"evento": "Silla vacía 2027-1", "inicio": "22 enero 2027", "fin": "3 febrero 2027", "notas": "Inscripción 22 de enero, registro 29 de enero, liquidación 1 de febrero y pago 3 de febrero.", "tipo_evento": "matricula"},
+        {"evento": "Autoajustes de matrícula", "inicio": "25 enero 2027", "fin": "26 enero 2027", "notas": "De 8:00 a.m. a 5:00 p.m.", "tipo_evento": "matricula"},
+        {"evento": "Inicio de clases 2027-1", "inicio": "1 febrero 2027", "fin": "", "notas": "Inicio oficial del periodo académico 2027-1.", "tipo_evento": "clases"}
+      ]
+    }
+  ]
+}

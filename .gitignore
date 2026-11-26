@@ -1,0 +1,204 @@
+# ═══════════════════════════════════════════════════════════════════
+# PARCERU - Copiloto Administrativo Poli JIC
+# .gitignore - Archivos que NO se suben al repositorio
+# ═══════════════════════════════════════════════════════════════════
+
+# ─── SECRETOS Y CONFIGURACIÓN SENSIBLE ─────────────────────────────
+# Variables de entorno (API keys)
+.env
+# Variables locales de desarrollo
+.env.local
+# Variables de producción  
+.env.production
+# Archivos de configuración sensible
+config/secrets.json
+# Archivos de llaves privadas
+*.key
+# Certificados SSL
+*.pem
+
+# ─── PYTHON BACKEND ────────────────────────────────────────────────
+# Cache de Python compilado
+__pycache__/
+# Archivos Python compilados
+*.pyc
+# Python optimizado
+*.pyo
+# Extensiones Python Windows
+*.pyd
+# Cache de pytest
+.pytest_cache/
+# Metadatos de paquetes
+*.egg-info/
+# Distribuciones de paquetes
+dist/
+# Archivos de build
+build/
+# Virtual environment
+venv/
+# Alternative venv name
+env/
+# Hidden venv folder
+.venv/
+
+# ─── DATOS Y BASE VECTORIAL ────────────────────────────────────────
+# Base vectorial (generada por run_ingesta.py)
+data/chroma_db/
+# PDFs de terceros: no redistribuir (ver NOTICE.md)
+data/raw/**/*.pdf
+# Backups automáticos
+data/backups/
+# Bases de datos SQLite
+*.sqlite3
+# Estado del monitoreo de documentos
+doc_watcher_state.json
+
+# ─── FRONTEND REACT ────────────────────────────────────────────────
+# Dependencias Node.js
+frontend/node_modules/
+# Build de producción
+frontend/dist/
+# Cache de Vite
+frontend/.vite/
+# Cache de Next.js (si se usa)
+frontend/.next/
+# Reportes de coverage
+frontend/coverage/
+# Build alternativo
+frontend/build/
+
+# ─── LOGS Y MONITOREO ──────────────────────────────────────────────
+# Archivos de log
+*.log
+# Directorio de logs
+logs/
+# Log principal de aplicación
+app.log
+# Log de errores
+error.log
+# Log de acceso HTTP
+access.log
+
+# ─── TESTING ───────────────────────────────────────────────────────
+# Coverage de Python
+.coverage
+# Reportes HTML de coverage
+htmlcov/
+# Cache de pytest
+.pytest_cache/
+# Resultados de tests
+test-results/
+# Directorio de coverage
+coverage/
+
+# ─── EDITORES E IDEs ───────────────────────────────────────────────
+# Configuración específica VSCode
+.vscode/settings.json
+# Debug configs VSCode
+.vscode/launch.json
+# IntelliJ IDEA
+.idea/
+# Vim swap files
+*.swp
+# Vim additional swap
+*.swo
+# Backup files
+*~
+# macOS file system
+.DS_Store
+# Windows thumbnails
+Thumbs.db
+
+# ─── DEPLOYMENT Y DOCKER ──────────────────────────────────────────
+# Docker configs locales
+.docker/
+# Override de docker-compose
+docker-compose.override.yml
+# Docker ignore específico
+.dockerignore
+
+# ─── TEMPORALES Y CACHE ────────────────────────────────────────────
+# Archivos temporales
+tmp/
+# Directorio temporal
+temp/
+# Archivos temporales hidden
+.tmp/
+# Extensiones temporales
+*.tmp
+# Cache general
+.cache/
+
+# ─── ASSETS GRANDES ────────────────────────────────────────────────
+# Imágenes grandes (logos)
+data/*.png
+# Imágenes JPEG
+data/*.jpg
+# Imágenes JPEG alternative
+data/*.jpeg
+# GIFs animados
+data/*.gif
+# Videos
+*.mp4
+# Videos AVI
+*.avi
+# Videos QuickTime
+*.mov
+
+# ─── ARCHIVOS DEL SISTEMA ──────────────────────────────────────────
+# Cualquier variante de .env
+.env.*
+# Process ID files
+*.pid
+# Socket files
+*.sock
+# Lock files
+*.lock
+
+# ─── ANALYTICS Y MÉTRICAS ──────────────────────────────────────────
+# Datos de analytics locales
+analytics_data/
+# Métricas exportadas
+metrics/
+# Exports de datos
+*.csv
+# Excel exports
+*.xlsx
+
+# ─── CERTIFICADOS Y SSL ────────────────────────────────────────────
+# Certificados SSL
+ssl/
+# Directorio de certificados
+certs/
+# Archivos de certificado
+*.crt
+# Certificate signing requests
+*.csr
+
+# ─── DOCUMENTACIÓN GENERADA ────────────────────────────────────────
+# Sphinx build
+docs/_build/
+# MkDocs build
+site/
+
+# ─── ESPECÍFICOS DEL PROYECTO ──────────────────────────────────────
+# Resultados de tests del hackathon
+preguntas_prueba_resultados.json
+
+.vercel
+.env*
+
+# Plantilla de variables (sin secretos): sí se versiona
+!.env.example
+
+# Logos retirados (con ®): no deben publicarse, ver NOTICE.md
+docs/marca/archivo/
+
+# Entregables de pruebas: sí se versionan aunque sean xlsx/csv/log
+!Entregables/
+!Entregables/**
+
+# Salidas temporales de herramientas de prueba
+playwright-report/
+frontend/test-results/
+locust_*.csv

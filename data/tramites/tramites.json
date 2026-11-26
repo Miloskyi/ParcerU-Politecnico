@@ -1,0 +1,563 @@
+{
+  "institucion": "Politécnico Colombiano Jaime Isaza Cadavid",
+  "fuentes": [
+    "Reglamento Estudiantil — Acuerdo Consejo Directivo 12 del 05/06/2002 y modificaciones",
+    "Calendario académico — Acuerdo Consejo Académico 09 del 09/07/2026",
+    "Resolución VA 0960 del 27/11/2025 — Servicios académicos conexos 2026",
+    "Guía GD-GE01 — Cancelación de asignaturas vía web",
+    "Guía para aspirantes a grado 2026 — Coordinación de Admisiones y Programación Académica",
+    "https://www.politecnicojic.edu.co"
+  ],
+  "tramites": [
+    {
+      "nombre": "Certificado de Notas",
+      "descripcion": "Solicitud de certificados académicos (calificaciones, notas por semestre u otros certificados en papel membrete) expedidos por la Coordinación de Admisiones y Programación Académica.",
+      "categoria": "certificados",
+      "tiempo_estimado": "5 días hábiles para estudiantes activos",
+      "costo": "Calificaciones por semestre: $16.872 — Otros certificados: $12.617 (tarifas 2026, Resolución VA 0960 de 2025)",
+      "oficina": "Coordinación de Admisiones y Programación Académica (Bloque P31, primer piso)",
+      "url_oficial": "https://www.politecnicojic.edu.co/certificados-academicos",
+      "keywords": ["certificado", "notas", "historial", "calificaciones", "académico", "récord", "historial académico", "constancia de notas", "record académico", "certificado de notas", "notas del semestre", "mis notas", "boletin", "boletín", "papel membrete"],
+      "pasos": [
+        "1. Descarga y diligencia el formato FD-GE76 'Solicitud de certificado académico' desde la página de certificados académicos del Poli.",
+        "2. Genera la factura del certificado en el sistema de facturación web (financieraweb.elpoli.edu.co/facturaswebpag).",
+        "3. Paga la factura por PSE o en banco autorizado.",
+        "4. Entrega el formato diligenciado junto con el soporte de pago en la Coordinación de Admisiones y Programación Académica.",
+        "5. Reclama el certificado en un plazo aproximado de 5 días hábiles."
+      ],
+      "documentos_requeridos": [
+        "Formato FD-GE76 diligenciado",
+        "Soporte de pago de la factura",
+        "Documento de identidad"
+      ],
+      "advertencias": [
+        "Los certificados se pueden reclamar durante 30 días calendario.",
+        "Los contenidos temáticos (programas de asignaturas) son gratuitos y se solicitan a la coordinación del programa académico.",
+        "Verifica las tarifas vigentes en https://www.politecnicojic.edu.co/tarifas-de-matriculas-y-servicios."
+      ]
+    },
+    {
+      "nombre": "Constancia de Matrícula Activa",
+      "descripcion": "Certificado que acredita que el estudiante está matriculado en el periodo vigente (útil para EPS, empleadores, subsidios o transporte).",
+      "categoria": "certificados",
+      "tiempo_estimado": "Descarga inmediata + firma en la Coordinación",
+      "costo": "Gratuito: un certificado de matrícula por semestre. Desde el segundo en el mismo semestre se debe generar factura.",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/certificados-academicos",
+      "keywords": ["constancia de matrícula", "certificado de matrícula", "matrícula activa", "estoy matriculado", "constancia de estudio", "certificado de estudio", "eps", "constancia para el trabajo"],
+      "pasos": [
+        "1. Ingresa a Polidinámico con tu usuario y clave institucional.",
+        "2. Descarga el certificado de matrícula del periodo vigente.",
+        "3. Lleva el certificado impreso a la Coordinación de Admisiones y Programación Académica para su firma.",
+        "4. Si ya solicitaste uno en el semestre, genera y paga la factura antes de solicitar el siguiente."
+      ],
+      "documentos_requeridos": [
+        "Certificado descargado de Polidinámico",
+        "Documento de identidad"
+      ],
+      "advertencias": [
+        "Solo un certificado de matrícula por semestre es gratuito.",
+        "Debes tener matrícula financiera y académica vigente."
+      ]
+    },
+    {
+      "nombre": "Cancelación de Materias",
+      "descripcion": "Cancelación de una o varias asignaturas del periodo vigente, vía web desde el Portal Académico (Universitas XXI), según la Guía GD-GE01.",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Inmediato (comprobante al correo institucional)",
+      "costo": "Sin costo. La cancelación no implica devolución total ni parcial del valor de la matrícula.",
+      "oficina": "Coordinación de Admisiones y Programación Académica — matriculas@elpoli.edu.co",
+      "url_oficial": "https://www.politecnicojic.edu.co/images/downloads/estudiantes/guia-de-usuario-para-cancelacion-de-asignaturas-via-web-v03.pdf",
+      "keywords": ["cancelar", "cancelo", "cancelación", "cancelacion", "retirar materia", "retirar asignatura", "dar de baja", "cancelar materia", "cancelar asignatura", "quitar materia", "salirme de una materia"],
+      "pasos": [
+        "1. Ingresa a www.politecnicojic.edu.co → Estudiantes → Portal Académico.",
+        "2. Inicia sesión con tu usuario (tu correo institucional sin @elpoli.edu.co) y tu clave de Universitas XXI.",
+        "3. En 'Servicios de Estudiantes' abre el menú 'Cancelación de asignaturas' y pulsa INICIAR en el tramitador.",
+        "4. Selecciona el plan de estudios, la asignatura a cancelar y el motivo de la cancelación.",
+        "5. Marca la casilla 'cancelar no implica devolución total/parcial' y pulsa 'SI DESEO CANCELAR' y luego 'CONTINUAR'.",
+        "6. Revisa el comprobante que llega a tu correo institucional.",
+        "7. Verifica en tu horario del Portal Académico que la asignatura ya no aparezca matriculada."
+      ],
+      "documentos_requeridos": [
+        "Usuario y clave del Portal Académico"
+      ],
+      "advertencias": [
+        "Plazo 2026-2: hasta el 06 de diciembre de 2026 a las 11:59 p.m. (Acuerdo Consejo Académico 09 de 2026).",
+        "Las asignaturas correquisito no se pueden cancelar por la web: solicítalo a matriculas@elpoli.edu.co para cancelarlas simultáneamente.",
+        "Para cancelar otra asignatura debes iniciar una nueva solicitud en el tramitador.",
+        "Revisa el efecto en tu carga académica y en tu promedio con la coordinación de tu programa."
+      ]
+    },
+    {
+      "nombre": "Cancelación del Semestre Académico",
+      "descripcion": "Cancelación de todas las asignaturas del periodo académico vigente (cancelación de matrícula) dentro de los plazos del calendario.",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Según respuesta de la Coordinación de Admisiones",
+      "costo": "Sin costo. No implica devolución del valor de la matrícula.",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/calendario-academico",
+      "keywords": ["cancelar semestre", "cancelación de semestre", "cancelacion de semestre", "cancelar matrícula", "retirarme del semestre", "aplazar semestre", "salirme del semestre", "retiro del semestre"],
+      "pasos": [
+        "1. Revisa el plazo de cancelación de semestre en el calendario académico vigente.",
+        "2. Realiza la cancelación de todas tus asignaturas desde el Portal Académico (o solicítala a matriculas@elpoli.edu.co si tienes correquisitos).",
+        "3. Conserva los comprobantes enviados a tu correo institucional.",
+        "4. Para volver a estudiar, solicita reingreso en las fechas establecidas."
+      ],
+      "documentos_requeridos": [
+        "Usuario y clave del Portal Académico"
+      ],
+      "advertencias": [
+        "Plazo 2026-2: hasta el 06 de diciembre de 2026 a las 11:59 p.m.",
+        "Según el Reglamento Estudiantil (art. 10, parágrafo 3), quien se retire de su primer y único periodo sin cancelar reglamentariamente debe inscribirse como estudiante nuevo; quien cancele reglamentariamente reingresa a primer semestre con el plan de estudios vigente.",
+        "Al reingresar, por regla general te acoges al último plan de estudios vigente."
+      ]
+    },
+    {
+      "nombre": "Inscripción de Trabajo de Grado",
+      "descripcion": "Inscripción de la opción o trabajo de grado (proyecto, práctica, monografía u otra modalidad) según la reglamentación de cada facultad y programa.",
+      "categoria": "grado",
+      "tiempo_estimado": "Según el comité o coordinación del programa",
+      "costo": "Según el plan de estudios (normalmente se matricula como asignatura)",
+      "oficina": "Coordinación académica del programa / Facultad correspondiente",
+      "url_oficial": "https://www.politecnicojic.edu.co/estudiantes",
+      "keywords": ["trabajo de grado", "proyecto de grado", "opción de grado", "opcion de grado", "monografía", "monografia", "anteproyecto", "tesis", "asesor de trabajo de grado", "inscribir trabajo de grado"],
+      "pasos": [
+        "1. Consulta con la coordinación de tu programa las modalidades de grado vigentes y los requisitos de créditos aprobados.",
+        "2. Elabora la propuesta o anteproyecto con el formato de tu facultad y consigue el aval del asesor o director.",
+        "3. Radica la propuesta ante la coordinación o el comité del programa en las fechas definidas por la facultad.",
+        "4. Matricula la asignatura de trabajo/opción de grado en el registro de asignaturas del Portal Académico, si tu plan la incluye.",
+        "5. Haz seguimiento a la aprobación y a los entregables definidos por el programa."
+      ],
+      "documentos_requeridos": [
+        "Propuesta o anteproyecto en el formato de la facultad",
+        "Aval del asesor/director",
+        "Historial académico (opcional, según el programa)"
+      ],
+      "advertencias": [
+        "Cada facultad del Poli define sus modalidades y fechas; confirma siempre con tu coordinación de programa.",
+        "Facultad de Ingeniería: fingenierias@elpoli.edu.co — Facultad de Administración: fadministracion@elpoli.edu.co."
+      ]
+    },
+    {
+      "nombre": "Solicitud de Grado",
+      "descripcion": "Proceso de graduación (ceremonia colectiva o privada) para pregrado y posgrado, gestionado por la Coordinación de Admisiones y Programación Académica a través de Polidinámico.",
+      "categoria": "grado",
+      "tiempo_estimado": "Hasta 3 días hábiles por etapa",
+      "costo": "Derechos de grado: $189.230 (incluye carné y marcada del diploma) — Grado privado/extraordinario: $264.257 (tarifas 2026)",
+      "oficina": "Coordinación de Admisiones y Programación Académica — solicitudgrados@elpoli.edu.co",
+      "url_oficial": "https://www.politecnicojic.edu.co/proceso-de-solicitud-de-grados",
+      "keywords": ["solicitud de grado", "el grado", "grado", "graduarme", "graduación", "graduacion", "ceremonia de grado", "derechos de grado", "título", "titulo", "diploma", "grados privados", "inscripción a grados"],
+      "pasos": [
+        "1. Verifica que culminaste el plan de estudios, el requisito de lengua extranjera (si aplica) y que tienes el certificado de asistencia a Saber Pro o Saber TyT.",
+        "2. Ingresa a www.politecnicojic.edu.co → Admisiones → Solicitud de grados, con tu usuario y clave de Polidinámico.",
+        "3. Actualiza tus datos personales (así aparecerán en tu título).",
+        "4. Sube los documentos: EC (Saber Pro/TyT, PDF), FO (foto 3x4 fondo blanco, JPG), CC (cédula al 150%, PDF) y la encuesta MEN (solo pregrado).",
+        "5. Obtén los paz y salvos de Biblioteca, Coordinación Académica, Costeo y Facturación y Admisiones.",
+        "6. Con el paz y salvo de Costeo, ingresa al Portal Académico → Facturas y Liquidación y paga los derechos de grado por PSE o banco.",
+        "7. Consulta el estado en el aplicativo y espera la confirmación en tu correo institucional."
+      ],
+      "documentos_requeridos": [
+        "Certificado de asistencia o resultado Saber Pro / Saber TyT (EC + cédula.pdf)",
+        "Fotografía fondo blanco, mínimo 300x400 px (FO + cédula.jpg)",
+        "Cédula ampliada al 150%, ambas caras (CC + cédula.pdf)",
+        "Confirmación de la encuesta del MEN (solo pregrado)"
+      ],
+      "advertencias": [
+        "Nombra los archivos así: EC12345678.pdf, FO12345678.jpg, CC12345678.pdf.",
+        "Sin el pago dentro del plazo no se otorga paz y salvo para la graduación.",
+        "Si recibiste recursos de investigación necesitas además el aval de la Dirección de Investigación y Posgrados.",
+        "Ceremonias 2026: Medellín 27 de noviembre (única); consulta siempre las fechas vigentes en la página de grados."
+      ]
+    },
+    {
+      "nombre": "Transferencia Interna entre Programas",
+      "descripcion": "Cambio de programa académico dentro del Politécnico Colombiano Jaime Isaza Cadavid (Reglamento Estudiantil, arts. 7 a 9).",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Según la sesión del Consejo de Facultad",
+      "costo": "Verificar en la Coordinación de Admisiones",
+      "oficina": "Coordinación de Admisiones y Programación Académica — decide el Consejo de Facultad del programa al que aspiras",
+      "url_oficial": "https://www.politecnicojic.edu.co/coordinacion-de-admisiones-y-programacion-academica",
+      "keywords": ["transferencia interna", "cambio de programa", "cambiar de carrera", "cambio de carrera", "cambiarme de programa", "otro programa", "trasladarme de programa", "transferencia"],
+      "pasos": [
+        "1. Verifica los requisitos: mínimo 10 créditos cursados y aprobados y promedio crédito acumulado igual o superior a 3.0.",
+        "2. Consulta el plazo de solicitud en el calendario académico.",
+        "3. Presenta la solicitud ante la Coordinación de Admisiones y Programación Académica.",
+        "4. El Consejo de Facultad del programa al que aspiras estudia y decide la solicitud según los cupos disponibles.",
+        "5. Si el programa no es afín al actual, presenta el estudio psicotécnico con Psicoorientación de Bienestar Institucional."
+      ],
+      "documentos_requeridos": [
+        "Solicitud de transferencia interna",
+        "Historial académico con promedio acumulado"
+      ],
+      "advertencias": [
+        "Plazo 2026-2: hasta el 04 de diciembre de 2026.",
+        "Solo se permite un cambio de programa en toda la vida académica (excepto estudiantes de nivel 1 promovidos a nivel 2).",
+        "Los cupos se asignan en estricto orden de promedio crédito de los aspirantes.",
+        "Ningún estudiante puede estar matriculado en dos programas de la Institución simultáneamente."
+      ]
+    },
+    {
+      "nombre": "Solicitud de Reingreso",
+      "descripcion": "Solicitud para retomar estudios después de haber cancelado el semestre, haberse retirado o haber sido retirado por bajo rendimiento académico (Reglamento Estudiantil, arts. 5, 10 y 20).",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Según el proceso de admisión del periodo",
+      "costo": "Formulario de reingreso y/o transferencia externa: $74.392 (tarifa 2026)",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/aspirantes",
+      "keywords": ["reingreso", "reintegro", "volver a estudiar", "retomar estudios", "regresar al poli", "volver al poli", "me retiré", "me sali", "bajo rendimiento", "reintegrarme"],
+      "pasos": [
+        "1. Revisa en la página de aspirantes las fechas de inscripción del siguiente periodo.",
+        "2. Genera y paga el formulario de reingreso.",
+        "3. Diligencia la inscripción como estudiante de reingreso.",
+        "4. Espera la respuesta de la Coordinación de Admisiones sobre cupo y plan de estudios asignado."
+      ],
+      "documentos_requeridos": [
+        "Documento de identidad",
+        "Soporte de pago del formulario de reingreso"
+      ],
+      "advertencias": [
+        "Por regla general te acoges al último plan de estudios vigente al ser aceptado de nuevo.",
+        "Retirados por bajo rendimiento: pueden solicitar reingreso al mismo u otro programa por una sola vez, un periodo académico después del retiro (art. 20).",
+        "Puedes solicitar simultáneamente reingreso y transferencia interna (art. 10, parágrafo 2)."
+      ]
+    },
+    {
+      "nombre": "Transferencia Externa",
+      "descripcion": "Ingreso al Poli de estudiantes que estuvieron o están matriculados en otra institución de educación superior (Reglamento Estudiantil, art. 11).",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Según el calendario de admisiones",
+      "costo": "Formulario de reingreso y/o transferencia externa: $74.392 — Reconocimiento de asignaturas externas: $41.304 por crédito (tarifas 2026)",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/aspirantes",
+      "keywords": ["transferencia externa", "vengo de otra universidad", "otra universidad", "pasarme al poli", "traslado de universidad", "cambiarme de universidad"],
+      "pasos": [
+        "1. Consulta las fechas de inscripción en la página de aspirantes.",
+        "2. Paga el formulario de transferencia externa.",
+        "3. Inscríbete como aspirante de transferencia y adjunta los certificados de notas y contenidos de la otra institución.",
+        "4. Solicita el reconocimiento (homologación) de las asignaturas cursadas."
+      ],
+      "documentos_requeridos": [
+        "Certificado de notas de la institución de origen",
+        "Contenidos programáticos de las asignaturas aprobadas",
+        "Documento de identidad"
+      ],
+      "advertencias": [
+        "El reconocimiento de asignaturas tiene costo por crédito.",
+        "Verifica la disponibilidad de cupos en el programa de interés."
+      ]
+    },
+    {
+      "nombre": "Homologación de Materias",
+      "descripcion": "Reconocimiento de asignaturas cursadas en otro programa o institución para que sean válidas en tu plan de estudios del Poli.",
+      "categoria": "normativa_academica",
+      "tiempo_estimado": "Según la sesión del Consejo de Facultad",
+      "costo": "Reconocimiento de asignaturas externas: $41.304 por crédito — Especializaciones: $165.218 — Maestrías: $330.436 por crédito (tarifas 2026)",
+      "oficina": "Coordinación del programa / Consejo de Facultad",
+      "url_oficial": "https://www.politecnicojic.edu.co/calendario-academico",
+      "keywords": ["homologación", "homologacion", "homologar", "reconocimiento de asignaturas", "reconocer materias", "convalidar", "convalidación", "materias vistas en otra universidad"],
+      "pasos": [
+        "1. Revisa el plazo de homologaciones en el calendario académico.",
+        "2. Reúne el certificado de notas y los contenidos programáticos de las asignaturas a reconocer.",
+        "3. Radica la solicitud ante la coordinación de tu programa.",
+        "4. Paga el valor por crédito reconocido cuando se genere la factura.",
+        "5. Verifica en el Portal Académico que las asignaturas queden registradas."
+      ],
+      "documentos_requeridos": [
+        "Certificado de notas original",
+        "Contenidos programáticos firmados por la institución de origen"
+      ],
+      "advertencias": [
+        "Plazo 2026-2: hasta el 28 de agosto de 2026 (ya vencido); consulta el plazo de 2027-1 en el calendario."
+      ]
+    },
+    {
+      "nombre": "Solicitud de Validación de Asignaturas",
+      "descripcion": "Presentación de una prueba de validación para acreditar el conocimiento de una asignatura (Reglamento Estudiantil, art. 41).",
+      "categoria": "normativa_academica",
+      "tiempo_estimado": "La prueba la programa el Consejo de Facultad",
+      "costo": "Validaciones: $82.754 por crédito (tarifa 2026)",
+      "oficina": "Coordinación del programa / Consejo de Facultad",
+      "url_oficial": "https://www.politecnicojic.edu.co/calendario-academico",
+      "keywords": ["validación", "validacion", "validar", "validar materia", "validar una", "validaciones", "examen de validación", "prueba de validación", "suficiencia"],
+      "pasos": [
+        "1. Revisa el plazo de solicitud de validaciones en el calendario académico.",
+        "2. Radica la solicitud ante la coordinación de tu programa.",
+        "3. Paga la factura de la validación (valor por crédito).",
+        "4. Presenta la prueba en la fecha definida por el Consejo de Facultad."
+      ],
+      "documentos_requeridos": [
+        "Solicitud de validación",
+        "Soporte de pago"
+      ],
+      "advertencias": [
+        "Plazo 2026-2: solicitud hasta el 27 de noviembre de 2026; reporte de notas hasta el 17 de diciembre de 2026.",
+        "Si no presentas la prueba en el día y hora fijados, la calificación será 0.0 (art. 50), salvo caso fortuito o fuerza mayor comprobados."
+      ]
+    },
+    {
+      "nombre": "Revisión de Nota y Segundo Calificador",
+      "descripcion": "Reclamación sobre una calificación: análisis con el profesor y solicitud de segundo calificador ante el Decano (Reglamento Estudiantil, arts. 46 a 48).",
+      "categoria": "normativa_academica",
+      "tiempo_estimado": "3 días hábiles para solicitar; el Decano designa calificadores en máximo 2 días hábiles",
+      "costo": "Sin costo",
+      "oficina": "Decanatura de la facultad / Director de Escuela",
+      "url_oficial": "https://www.politecnicojic.edu.co/reglamento-estudiantil",
+      "keywords": ["revisión de nota", "revision de nota", "segundo calificador", "reclamar nota", "reclamo de nota", "calificación injusta", "nota injusta", "calificación", "calificacion", "me calificaron mal"],
+      "pasos": [
+        "1. Al recibir el resultado, analiza la evaluación con el profesor (art. 46).",
+        "2. Si persiste el desacuerdo, solicita por escrito segundo calificador al Decano o Director de Escuela dentro de los 3 días hábiles siguientes a la entrega de la nota (art. 47).",
+        "3. El Decano designa dos nuevos calificadores en máximo 2 días hábiles.",
+        "4. La nota definitiva será el promedio aritmético de las dos nuevas calificaciones."
+      ],
+      "documentos_requeridos": [
+        "Solicitud escrita con la argumentación",
+        "Copia de la evaluación (si está disponible)"
+      ],
+      "advertencias": [
+        "El plazo de 3 días hábiles es estricto.",
+        "Si un examen escrito lo pierde el 50% o más del grupo, los estudiantes pueden solicitar su repetición ante el Consejo de Facultad (art. 48)."
+      ]
+    },
+    {
+      "nombre": "Recurso de Reposición y Apelación",
+      "descripcion": "Recursos contra decisiones de carácter sancionatorio (Reglamento Estudiantil, art. 88): reposición ante la misma autoridad y apelación ante el superior inmediato.",
+      "categoria": "normativa_academica",
+      "tiempo_estimado": "3 días hábiles siguientes a la notificación para interponerlo",
+      "costo": "Sin costo",
+      "oficina": "Autoridad que tomó la decisión (reposición) / Consejo de Facultad o Escuela (apelación)",
+      "url_oficial": "https://www.politecnicojic.edu.co/reglamento-estudiantil",
+      "keywords": ["recurso de reposición", "recurso de reposicion", "reposición", "reposicion", "apelación", "apelacion", "apelar", "recurso", "sanción", "sancion", "impugnar", "proceso disciplinario"],
+      "pasos": [
+        "1. Lee con atención la decisión notificada y la fecha de notificación personal.",
+        "2. Redacta el recurso por escrito, expresando las razones que lo sustentan.",
+        "3. Reposición: preséntalo personalmente ante la misma autoridad que tomó la decisión dentro de los 3 días hábiles siguientes a la notificación.",
+        "4. Apelación: interponlo para que el superior inmediato (Consejo de Facultad o Escuela) revise la decisión.",
+        "5. Guarda constancia de radicación y espera la respuesta por escrito."
+      ],
+      "documentos_requeridos": [
+        "Escrito del recurso firmado",
+        "Copia de la decisión notificada",
+        "Pruebas que soporten tus argumentos"
+      ],
+      "advertencias": [
+        "Para reclamar una calificación usa primero el procedimiento de segundo calificador (art. 47).",
+        "Si estás en un proceso disciplinario, puedes pedir orientación a Bienestar Institucional."
+      ]
+    },
+    {
+      "nombre": "Liquidación y Pago de Matrícula",
+      "descripcion": "Descarga de la liquidación de matrícula y pago de derechos para el siguiente periodo académico.",
+      "categoria": "financiero",
+      "tiempo_estimado": "Inmediato (pago en línea)",
+      "costo": "Según estrato y sede (Acuerdo Consejo Directivo 23 de 2024). Centros regionales 2026: total aprox. $1.705.023. Puede aplicar Política de Gratuidad.",
+      "oficina": "Costeo y Facturación — Vicerrectoría Administrativa",
+      "url_oficial": "https://www.politecnicojic.edu.co/tarifas-de-matriculas-y-servicios",
+      "keywords": ["liquidación", "liquidacion", "pago de matrícula", "pagar matrícula", "pagar matricula", "recibo de matrícula", "factura de matrícula", "valor de la matrícula", "cuánto cuesta", "matrícula", "matricula", "pse", "recargo"],
+      "pasos": [
+        "1. Ingresa al Portal Académico con tu usuario institucional.",
+        "2. Abre la opción 'Facturas y Liquidación' y descarga la liquidación del periodo.",
+        "3. Verifica si te aplican gratuidad, descuentos o exenciones antes de pagar.",
+        "4. Paga por PSE en línea o en banco autorizado dentro de la fecha sin recargo.",
+        "5. Conserva el comprobante de pago."
+      ],
+      "documentos_requeridos": [
+        "Usuario y clave del Portal Académico"
+      ],
+      "advertencias": [
+        "2027-1: liquidación desde el 23 de diciembre de 2026; pago sin recargo hasta el 30 de diciembre de 2026 a las 4:00 p.m.; con recargo del 10% hasta el 07 de enero de 2027 a las 4:00 p.m.",
+        "Ningún estudiante puede matricularse sin el recibo de pago o el pagaré con los acuerdos de pago (art. 37); los casos especiales los estudia el Comité de Matrículas.",
+        "Consulta las circulares de descuentos de matrícula en la sección de Costeo y Facturación."
+      ]
+    },
+    {
+      "nombre": "Inscripción de Asignaturas (Automatrícula)",
+      "descripcion": "Registro de asignaturas de estudiantes antiguos en el Portal Académico según la cita asignada.",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Durante la ventana de registro",
+      "costo": "Incluido en la matrícula",
+      "oficina": "Coordinación de Admisiones y Programación Académica — matriculas@elpoli.edu.co",
+      "url_oficial": "https://politecnicojic.universitasxxi.cloud/portal/login",
+      "keywords": ["inscripción de materias", "inscripcion de materias", "inscribir materias", "registro de asignaturas", "automatrícula", "automatricula", "matricular materias", "cita de matrícula", "horario", "autoajustes", "créditos", "creditos"],
+      "pasos": [
+        "1. Consulta tu cita de automatrícula en el Portal Académico (publicación 2027-1: 13 de enero de 2027).",
+        "2. Verifica que tu matrícula financiera esté paga.",
+        "3. En tu cita, registra tus asignaturas y grupos en el Portal Académico (preferiblemente desde computador).",
+        "4. Si necesitas cambios, usa los días de autoajustes.",
+        "5. Revisa tu horario final en el Portal Académico."
+      ],
+      "documentos_requeridos": [
+        "Usuario y clave del Portal Académico",
+        "Matrícula financiera paga"
+      ],
+      "advertencias": [
+        "Registro 2027-1 estudiantes antiguos: 18 al 22 de enero de 2027. Autoajustes: 25 y 26 de enero de 2027 (8:00 a.m.–5:00 p.m.).",
+        "Puedes matricular como máximo los créditos del periodo según tu plan; con promedio del semestre anterior ≥ 4.0 puedes tomar créditos adicionales (art. 32).",
+        "La matrícula extemporánea solo la autoriza el Vicerrector de Docencia e Investigación, hasta 10 días hábiles después de iniciado el semestre y por justa causa (art. 33)."
+      ]
+    },
+    {
+      "nombre": "Becas, Gratuidad y Apoyos Socioeconómicos",
+      "descripcion": "Orientación sobre beneficios para financiar la matrícula y apoyos de Bienestar. El Poli actúa como enlace: los beneficios los otorgan entidades externas (MEN, Sapiencia, Comfama, Gobernación, Prosperidad Social).",
+      "categoria": "bienestar",
+      "tiempo_estimado": "Según la convocatoria de cada entidad",
+      "costo": "Sin costo",
+      "oficina": "Dirección de Bienestar Institucional e Interacción Social — bienestar@elpoli.edu.co, ext. 4155",
+      "url_oficial": "https://www.politecnicojic.edu.co/becas-y-beneficios",
+      "keywords": ["beca", "becas", "auxilio", "apoyo económico", "apoyo economico", "gratuidad", "matrícula cero", "sapiencia", "becas futuro", "comfama", "jóvenes en acción", "jovenes en accion", "crédito condonable", "fondo alimentario", "alimentación", "subsidio", "descuento"],
+      "pasos": [
+        "1. Revisa la página 'Becas y beneficios' del Poli para ver los programas vigentes.",
+        "2. Verifica si cumples la Política de Gratuidad del MEN (Decreto 2271 de 2023) para estudiantes de pregrado en IES públicas.",
+        "3. Si vives en Medellín, consulta Becas Futuro y créditos condonables de Sapiencia.",
+        "4. Consulta otras opciones: Fondo Fraternidad Comfama, Becas Regiones y Jóvenes en Acción.",
+        "5. Para apoyos internos (p. ej., Fondo Alimentario) atiende las convocatorias semestrales de Bienestar Institucional."
+      ],
+      "documentos_requeridos": [
+        "Documento de identidad",
+        "Liquidación de matrícula",
+        "Documentos exigidos por cada convocatoria"
+      ],
+      "advertencias": [
+        "El Poli no otorga directamente estas becas; solo sirve de enlace con las entidades.",
+        "Cada convocatoria tiene requisitos y fechas propias; revísalas antes de pagar la matrícula."
+      ]
+    },
+    {
+      "nombre": "Solicitud de Duplicado de Carné",
+      "descripcion": "Expedición de carné estudiantil (digital o físico) por pérdida o deterioro.",
+      "categoria": "certificados",
+      "tiempo_estimado": "Según la Coordinación de Admisiones",
+      "costo": "Carné estudiante digital o físico: $39.762 (tarifa 2026)",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/estudiantes",
+      "keywords": ["carné", "carne", "duplicado de carné", "perdí el carné", "perdi el carne", "carné estudiantil", "carnet"],
+      "pasos": [
+        "1. Genera la factura del carné en el sistema de facturación web del Poli.",
+        "2. Paga por PSE o en banco autorizado.",
+        "3. Presenta el soporte de pago en la Coordinación de Admisiones y Programación Académica.",
+        "4. Reclama tu carné o actívalo en la App-PJIC si es digital."
+      ],
+      "documentos_requeridos": [
+        "Documento de identidad",
+        "Soporte de pago"
+      ],
+      "advertencias": [
+        "En la matrícula, el carné solo se cobra a estudiantes nuevos."
+      ]
+    },
+    {
+      "nombre": "Cursos Vacacionales",
+      "descripcion": "Cursos intensivos en el periodo de vacaciones para adelantar o repetir asignaturas.",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Aprox. 3 semanas de clase",
+      "costo": "$82.754 por crédito (tarifa 2026). Mínimo 20 estudiantes; si no se completa, el costo total lo asumen los inscritos.",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/calendario-academico",
+      "keywords": ["curso vacacional", "cursos vacacionales", "vacacional", "intersemestral", "curso de vacaciones", "adelantar materias", "repetir materia en vacaciones"],
+      "pasos": [
+        "1. Revisa la oferta y la fecha de inscripción en el calendario académico.",
+        "2. Inscríbete en la fecha establecida.",
+        "3. Espera la aprobación del curso (tope mínimo de inscritos).",
+        "4. Descarga la liquidación y paga dentro del plazo.",
+        "5. Asiste a las clases y verifica el reporte de notas."
+      ],
+      "documentos_requeridos": [
+        "Usuario y clave del Portal Académico"
+      ],
+      "advertencias": [
+        "Referencia 2026-1: inscripción 12 de junio, pago hasta el 19 de junio y cursos del 22 de junio al 12 de julio de 2026."
+      ]
+    },
+    {
+      "nombre": "Silla Vacía",
+      "descripcion": "Modalidad para cursar asignaturas de forma individual, para personas matriculadas o no matriculadas en el Poli.",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Según el calendario de silla vacía",
+      "costo": "Matriculados: $195.368 por crédito — No matriculados: $208.793 por crédito — Seguro: $21.642 (tarifas 2026)",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/calendario-academico",
+      "keywords": ["silla vacía", "silla vacia", "materia suelta", "cursar una sola materia", "asignatura individual"],
+      "pasos": [
+        "1. Inscríbete en la fecha de inscripción de silla vacía.",
+        "2. Registra la asignatura en la fecha de registro.",
+        "3. Descarga la liquidación y paga en la fecha indicada."
+      ],
+      "documentos_requeridos": [
+        "Documento de identidad"
+      ],
+      "advertencias": [
+        "2027-1: inscripción 22 de enero, registro 29 de enero, liquidación 1 de febrero y pago 3 de febrero de 2027."
+      ]
+    },
+    {
+      "nombre": "Duplicado de Diploma o Copia de Acta de Grado",
+      "descripcion": "Solicitud de copia del acta de grado o duplicado del diploma para egresados del Poli.",
+      "categoria": "grado",
+      "tiempo_estimado": "Según la Coordinación de Admisiones",
+      "costo": "Copia acta de grado: $2.524 (hasta 2020-2) / $20.683 (desde 2021-1). Duplicado de diploma: $44.459 (antes de 2020-2) / $110.312 (desde 2021-1). Tarifas 2026.",
+      "oficina": "Coordinación de Admisiones y Programación Académica",
+      "url_oficial": "https://www.politecnicojic.edu.co/certificados-academicos",
+      "keywords": ["duplicado de diploma", "copia del acta de grado", "acta de grado", "perdí el diploma", "egresado", "egresada", "copia del diploma"],
+      "pasos": [
+        "1. Diligencia la solicitud (formato FD-GE76 u otro indicado por la Coordinación).",
+        "2. Genera y paga la factura correspondiente.",
+        "3. Entrega la solicitud y el soporte de pago en la Coordinación de Admisiones.",
+        "4. Reclama el documento cuando te notifiquen."
+      ],
+      "documentos_requeridos": [
+        "Documento de identidad",
+        "Soporte de pago",
+        "Denuncia de pérdida (si aplica para duplicado de diploma)"
+      ],
+      "advertencias": [
+        "Los valores dependen del año de graduación (papel de alta seguridad desde 2021-1)."
+      ]
+    },
+    {
+      "nombre": "Inscripción de Aspirantes Nuevos",
+      "descripcion": "Inscripción a programas técnicos, tecnológicos, profesionales o de posgrado del Poli (Reglamento Estudiantil, art. 6).",
+      "categoria": "gestion_academica",
+      "tiempo_estimado": "Según el calendario de admisiones",
+      "costo": "Formulario pregrado (nuevo y tecnólogo): $49.079 — Posgrados: $173.579 (tarifas 2026)",
+      "oficina": "Coordinación de Admisiones y Programación Académica — admisiones@elpoli.edu.co, ext. 4435",
+      "url_oficial": "https://www.politecnicojic.edu.co/aspirantes",
+      "keywords": ["aspirante", "admisión", "admision", "quiero estudiar en el poli", "entrar al poli", "nuevo ingreso", "estudiante nuevo", "icfes", "saber 11", "inscribirme", "inscripción al poli"],
+      "pasos": [
+        "1. Revisa la oferta académica y la página de aspirantes (inscripciones 2027-1 abiertas).",
+        "2. Elige la inscripción de pregrados o de posgrados.",
+        "3. Paga el formulario de inscripción.",
+        "4. Diligencia el formulario y adjunta los documentos solicitados.",
+        "5. Cumple los mecanismos de selección definidos por el Consejo Académico y consulta los resultados."
+      ],
+      "documentos_requeridos": [
+        "Diploma de bachiller registrado por autoridad competente",
+        "Resultados de las pruebas de Estado (Saber 11 / ICFES)",
+        "Documento de identidad"
+      ],
+      "advertencias": [
+        "Ningún estudiante puede estar matriculado en dos programas de la Institución simultáneamente.",
+        "Estudiantes de colegios con convenio de articulación pueden tener condiciones especiales de ingreso."
+      ]
+    },
+    {
+      "nombre": "Solicitud de Paz y Salvo Académico",
+      "descripcion": "Paz y salvos institucionales requeridos para grado u otros trámites: Biblioteca, Coordinación Académica, Costeo y Facturación y Admisiones.",
+      "categoria": "certificados",
+      "tiempo_estimado": "Hasta 3 días hábiles por dependencia (secuencial)",
+      "costo": "Sin costo (salvo multas o deudas pendientes)",
+      "oficina": "Biblioteca, Coordinación Académica, Costeo y Facturación y Coordinación de Admisiones",
+      "url_oficial": "https://www.politecnicojic.edu.co/proceso-de-solicitud-de-grados",
+      "keywords": ["paz y salvo", "paz y salvos", "deuda", "biblioteca", "multa", "costeo"],
+      "pasos": [
+        "1. Inscríbete en el proceso (por ejemplo, solicitud de grados en Polidinámico).",
+        "2. Los paz y salvos se generan de forma secuencial: Biblioteca → Coordinación Académica → Costeo y Facturación → Admisiones.",
+        "3. Si alguna dependencia reporta pendientes (libros, multas, deudas), resuélvelos y vuelve a consultar el estado."
+      ],
+      "documentos_requeridos": [
+        "Usuario y clave de Polidinámico"
+      ],
+      "advertencias": [
+        "La multa de biblioteca por entrega tardía es de $2.934 por día (tarifa 2026)."
+      ]
+    }
+  ]
+}
