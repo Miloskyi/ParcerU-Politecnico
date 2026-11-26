@@ -30,7 +30,7 @@ def set_tramites_path(monkeypatch):
     para que el agente encuentre tramites.json sin depender del directorio
     de trabajo actual.
     """
-    ruta = Path(__file__).parent.parent / "data" / "tramites" / "tramites.json"
+    ruta = Path(__file__).parents[2] / "data" / "tramites" / "tramites.json"
     monkeypatch.setenv("TRAMITES_PATH", str(ruta))
 
 

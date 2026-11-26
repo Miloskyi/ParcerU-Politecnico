@@ -1,0 +1,14 @@
+# Dependencias de pruebas de PARCERU (Plan de Pruebas IEEE 829 v1.1)
+# Instalar con: pip install -r requirements.txt -r requirements-dev.txt
+pytest>=8.2.2
+pytest-cov>=5.0.0
+pytest-asyncio>=0.23.7
+pytest-html>=4.1.1           # Reporte HTML de cada ciclo
+pytest-playwright>=0.5.0     # E2E de la interfaz (CP-12, CP-15, CP-29, CP-38)
+playwright>=1.44.0
+locust>=2.29.0               # Carga de 100 usuarios (CP-36)
+ruff>=0.5.0                  # Análisis estático (herramienta definida en la SRS)
+bandit>=1.7.9                # Análisis de seguridad del código Python
+pip-audit>=2.7.3             # Vulnerabilidades conocidas en dependencias
+python-docx>=1.1.2           # Generación de los documentos entregables
+openpyxl>=3.1.5              # Matriz de trazabilidad y golden set en Excel
